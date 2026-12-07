@@ -6,16 +6,29 @@
 
 ```
 qtsupport/
-├── .github/workflows/   # CI/CD：deploy-site.yml（site/* tag → 构建 + Terraform + 上传 OSS + 刷新 CDN）
-├── manifests/terraform/ # IaC：OSS 桶 + CDN + DNS（support.quanttide.com）
+├── .github/workflows/   # CI/CD：deploy-site.yml / deploy-lite.yml（site/* · lite/* tag → 构建 + Terraform + 上传 OSS + 刷新 CDN）
+├── manifests/terraform/ # IaC：OSS 桶 + CDN + DNS（support.quanttide.com / lite.support.quanttide.com）
 └── src/
     ├── site/            # 对外门户（React + Vite）
+    ├── lite/            # 客户轻端（React + Vite，手机上的搜索与解决方案列表）
     └── studio/          # 客户侧前台原型（Flutter Web：提交工单 / 我的工单）
 ```
 
+## 发布
+
+按 scope 打 tag 触发对应流水线，构建 → OSS 桶 → CDN：
+
+| tag | 工作流 | 桶 / CDN |
+|---|---|---|
+| `site/*` | `deploy-site.yml` | `qtsupport-site` / `support.quanttide.com` |
+| `lite/*` | `deploy-lite.yml` | `qtsupport-lite` / `lite.support.quanttide.com` |
+
+版本号由用户定。
+
 ## 线上站点
 
-<https://support.quanttide.com>
+- 门户：<https://support.quanttide.com>
+- 轻端：<https://lite.support.quanttide.com>
 
 ## 关联
 

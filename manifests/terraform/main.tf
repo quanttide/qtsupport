@@ -29,6 +29,12 @@ variable "oss_bucket_name" {
   default     = "qtsupport-site"
 }
 
+variable "oss_lite_bucket_name" {
+  description = "轻端桶名（OSS 全局唯一；静态网站模式）"
+  type        = string
+  default     = "qtsupport-lite"
+}
+
 # 平台远程状态：资源组等系统级资源引用（state 在 env:/quanttide-platform/terraform.tfstate，prefix 为 OSS backend 默认）
 data "terraform_remote_state" "platform" {
   backend = "oss"

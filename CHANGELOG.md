@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+- `src/lite` 客户轻端首版（`lite/v0.1.0`，lite.support.quanttide.com）：搜索框 + 解决方案列表 + 未命中空态；骨架照 `src/site`，数据取档案投影
+- `manifests/terraform/lite.tf` 与 `.github/workflows/deploy-lite.yml`：桶 `qtsupport-lite` + CDN + DNS，`lite/*` tag 发布
+
 ### Changed
 - 定位改为「货架」：本仓是对外门户，用户是外部客户，资产生产在 `qtcloud-support`（库存）；`README` 目录补 `src/studio`，修正与 `qtcloud-support` 的挂载关系描述- `src/site` 删除自编内容（更多支持方式渠道卡、假搜索框、热门方案称号、详情页引流块、顶栏三平台导航、页脚提示），仅保留业务-问题结构；更名「量潮客户支持中心」；种子数据加业务线字段
 - `src/site` 解决方案种子数据同步档案现况：六条旧条目下线（内部指引/过时制度/售卖与招聘内容），仅存「官网课程的资料怎么获取」（源自 data/profile 去重问答库）

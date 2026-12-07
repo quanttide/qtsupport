@@ -1,0 +1,92 @@
+/* 量潮客户支持轻端——手机优先，单列，只做一件事：查得到答案 */
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro SC", "PingFang SC", "Segoe UI", "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+  color: #1d1d1f;
+  background-color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.app {
+  min-height: 100vh;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px calc(24px + env(safe-area-inset-bottom));
+}
+
+.bar {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.brand { font-size: 0.95rem; font-weight: 600; }
+
+.page { flex: 1; padding-top: 32px; }
+
+.title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.search {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  color: #1d1d1f;
+  background: #f5f5f7;
+  border: 0;
+  border-radius: 12px;
+  appearance: none;
+}
+.search::placeholder { color: #86868b; }
+.search:focus { outline: 2px solid #0066cc22; background: #f0f0f2; }
+
+.list { list-style: none; margin-top: 24px; }
+
+.item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.item-head {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 2px;
+  background: none;
+  border: 0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  color: #1d1d1f;
+}
+.item-title { font-size: 1.05rem; font-weight: 600; }
+.item-biz { flex: none; font-size: 0.78rem; color: #86868b; }
+
+.item-body { padding: 0 2px 22px; }
+.item-body p { margin-bottom: 12px; font-size: 0.98rem; color: #424245; }
+.item-body p:last-child { margin-bottom: 0; }
+
+.empty {
+  margin-top: 28px;
+  padding: 20px;
+  background: #f5f5f7;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  color: #6e6e73;
+}
+
+.foot {
+  padding-top: 28px;
+  font-size: 0.78rem;
+  color: #86868b;
+  text-align: center;
+}
